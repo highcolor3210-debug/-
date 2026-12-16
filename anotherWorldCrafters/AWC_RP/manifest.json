@@ -1,0 +1,13 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Another World Crafters Ver.0.0.1 [RP]",
+    "description": "異世界で生き延び、進化する — サバイバル進化アドオン",
+    "uuid": "90ea2772-b4f3-41ef-b4bc-e1ddf66fd848",
+    "version": [0, 0, 1],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    { "type": "resources", "uuid": "1bb41534-d928-4256-b200-c7c4721b90ed", "version": [0, 0, 1] }
+  ]
+}

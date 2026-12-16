@@ -1,0 +1,19 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Another World Crafters Ver.0.0.1 [BP]",
+    "description": "異世界で生き延び、進化する — サバイバル進化アドオン",
+    "uuid": "de693133-19e8-4747-b8f3-81380425750c",
+    "version": [0, 0, 1],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    { "type": "data", "uuid": "3e1a3d87-4d98-4504-b071-fe4270b33b04", "version": [0, 0, 1] },
+    { "type": "script", "language": "javascript", "uuid": "dad7d746-c5dc-4485-8657-5e7d66e0e286", "entry": "scripts/main.js", "version": [0, 0, 1] }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.10.0" },
+    { "module_name": "@minecraft/server-ui", "version": "2.0.0" },
+    { "uuid": "90ea2772-b4f3-41ef-b4bc-e1ddf66fd848", "version": [0, 0, 1] }
+  ]
+}
